@@ -1,5 +1,7 @@
 Welcome to the DANC_spm_python wiki!
 
+# Compilation instructions
+
 Make sure you are using the DANC lab fork of [spm_dev](https://github.com/danclab/spm).
 
 1. Copy `spm_make_standalone.m` to `spm_dev/config`. Edit the file to include the correct paths to `convert_ctf_fif_to_spm.m` and `spm_eeg_smoothmesh_multilayer_mm.m`, and `spm_my_defaults.m` in the call to mcc at the end. If you want to add any other functions that should be available from python, add them here.
